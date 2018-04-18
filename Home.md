@@ -7,9 +7,9 @@
 ## 接口返回包装格式:
 ```
 	{    
-		code : 0,                 //错误码,0为成功,其他都为错误
-		message : "信息",         //信息
-		data : {...}              //数据
+		Integer code 错误码,0为成功,其他都为错误
+		String msg 信息
+		data : {...}  数据
 	}
 ```
 ## Page接口返回包装格式:
@@ -18,8 +18,8 @@
 	}
 	实际意义:
 	{    
-		code : 0,                 //错误码,0为成功,其他都为错误
-		message : "信息",         //信息
+		Integer code 错误码,0为成功,其他都为错误
+		String msg 信息
 		data : {
 			Integer pagedBegin 第一条在所有数据中的位置
 			Integer curPage 当前页码
