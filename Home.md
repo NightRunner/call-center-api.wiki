@@ -21,12 +21,11 @@
 		Integer code 错误码,0为成功,其他都为错误
 		String msg 信息
 		data : {
-			Integer pagedBegin 第一条在所有数据中的位置
-			Integer curPage 当前页码
+			Integer pageIndex 当前页码
 			Integer pageSize  每页条数
-			Integer total 总条数
+			Integer totalRecord 总条数
 			Integer totalPage 总页数
-			result : [...] 数据列表
+			datas: [...] 数据列表
 		}              
 	}
 ```
