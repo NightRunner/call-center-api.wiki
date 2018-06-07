@@ -36,3 +36,20 @@
 		}              
 	}
 ```
+## IdAndName 类型说明:
+```
+	简化写法: IdAndName prop
+	实际意义:
+		prop : {    
+			Integer id id
+			String name name      
+		}
+
+	简化写法: IdAndName[] prop
+	实际意义:
+		prop [ {    
+			Integer id id
+			String name name      
+		}...]
+
+```
